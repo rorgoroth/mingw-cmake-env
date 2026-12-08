@@ -2,3 +2,4 @@ cache_dir = "@MINGW_INSTALL_PREFIX@/ccache"
 max_size = 750M
 sloppiness = locale,time_macros,include_file_mtime,include_file_ctime
 compiler_check = none
+compiler_type = clang
