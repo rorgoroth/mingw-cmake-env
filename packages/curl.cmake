@@ -8,8 +8,8 @@ ExternalProject_Add(curl
           openssl
           zlib
           zstd
-  URL https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.bz2
-  URL_HASH SHA256=95b22eb32bf6d1fa6e3e9463bdb61cece3efc56d86576a9b3cbd428246a6d854
+  URL https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.bz2
+  URL_HASH SHA256=ceb3210eb2fb7b7fe7f461fb128da4eb7e71214717d7418ecfd01149041e7822
   DOWNLOAD_EXTRACT_TIMESTAMP 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
