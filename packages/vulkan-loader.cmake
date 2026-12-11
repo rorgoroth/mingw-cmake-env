@@ -1,8 +1,8 @@
 ExternalProject_Add(
   vulkan-loader
   DEPENDS vulkan-headers
-  URL https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/v1.4.370.tar.gz
-  URL_HASH SHA256=10450ebbc1a06dca207be7db6dae0e5a8b1c499a21bb0e26407b48e01ce550c5
+  URL https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/v1.4.371.tar.gz
+  URL_HASH SHA256=412b457ae344ff65c4d131ede0d61a991167f07d609dc57edfc7b3dbf7b703e0
   DOWNLOAD_EXTRACT_TIMESTAMP 1
   UPDATE_COMMAND ""
   PATCH_COMMAND ${EXEC} patch -p1 < ${CMAKE_CURRENT_SOURCE_DIR}/vulkan-loader-0001.patch
