@@ -4,7 +4,7 @@ ExternalProject_Add(
   GIT_SHALLOW 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DTARGET_ARCHITECTURE=x86_64
     -DBUILD_BINARY=OFF

@@ -4,7 +4,7 @@ ExternalProject_Add(
   GIT_SHALLOW 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DENABLE_LIB_ONLY=OFF
     -DENABLE_APP=OFF

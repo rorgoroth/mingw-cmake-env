@@ -6,7 +6,7 @@ ExternalProject_Add(
   GIT_TAG main
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DBUILD_EXAMPLES=OFF
     -DBUILD_EXPERIMENTAL=ON

@@ -5,7 +5,7 @@ ExternalProject_Add(
   GIT_SHALLOW 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DPNG_BUILD_ZLIB=OFF
     -DPNG_DEBUG=OFF

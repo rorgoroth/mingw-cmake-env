@@ -5,7 +5,7 @@ ExternalProject_Add(
   GIT_TAG main
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC_NLTO} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC_NLTO} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DWITH_TURBOJPEG=OFF
   BUILD_COMMAND ${NINJA_NLTO} -C <BINARY_DIR>

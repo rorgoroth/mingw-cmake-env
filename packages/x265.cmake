@@ -3,7 +3,7 @@ ExternalProject_Add(
   GIT_REPOSITORY https://github.com/Multicorewareinc/x265.git
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR>/source -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR>/source -B <BINARY_DIR>
     ${cmake_conf_args}
     -DCHECKED_BUILD=OFF
     -DDETAILED_CU_STATS=OFF

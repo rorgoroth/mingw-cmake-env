@@ -4,7 +4,7 @@ ExternalProject_Add(
   GIT_SHALLOW 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
-    ${EXEC} cmake -H<SOURCE_DIR> -B<BINARY_DIR>
+    ${EXEC} cmake -S <SOURCE_DIR> -B <BINARY_DIR>
     ${cmake_conf_args}
     -DLIBSAMPLERATE_EXAMPLES=OFF
   BUILD_COMMAND ${NINJA} -C <BINARY_DIR>
