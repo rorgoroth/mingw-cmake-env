@@ -3,8 +3,8 @@ find_program(PKGCONFIG NAMES pkg-config)
 ExternalProject_Add(
   llvm
   EXCLUDE_FROM_ALL 1
-  URL https://github.com/rorgoroth/llvm-mingw-toolchain/releases/download/23.1.7/23.1.7.tar.zst
-  URL_HASH SHA256=9046b9cd825b582c434e61f81d41ae6cb5c17ec72db8417afe7df919d5b0cc37
+  URL https://github.com/rorgoroth/llvm-mingw-toolchain/releases/download/23.1.8/23.1.8.tar.zst
+  URL_HASH SHA256=d604afe042b29f40a388e8f72db11b3b72aa8c2605919a4127fc0f81b3c7c588
   DOWNLOAD_EXTRACT_TIMESTAMP 1
   CONFIGURE_COMMAND ""
   BUILD_COMMAND ""
