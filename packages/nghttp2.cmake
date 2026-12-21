@@ -1,7 +1,7 @@
 ExternalProject_Add(
   nghttp2
-  URL https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.xz
-  URL_HASH SHA256=c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116
+  URL https://github.com/nghttp2/nghttp2/releases/download/v1.72.0/nghttp2-1.72.0.tar.xz
+  URL_HASH SHA256=19c0d906518f5bdd83d15a682380c5feada51af719ba80060d0d8b770ee7ef6e
   DOWNLOAD_EXTRACT_TIMESTAMP 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
