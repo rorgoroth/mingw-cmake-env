@@ -302,7 +302,7 @@ update "v$a" "v$b"
 # mujs
 pkg=mujs
 a=$(cat ./packages/mujs.cmake | grep 'mujs' | sed -n 's,.*/\([0-9][^>]*\)\.tar.*,\1,p')
-b=$(git ls-remote --tags 'https://codeberg.org/ccxvii/mujs.git' | sed -n 's,.*refs/tags/\([0-9][0-9.]*\)$,\1,p' | sort -Vr | head -1)
+b=$(git ls-remote --tags 'https://github.com/ArtifexSoftware/mujs.git' | sed -n 's,.*refs/tags/\([0-9][0-9.]*\)$,\1,p' | sort -Vr | head -1)
 check
 update -s "s/VERSION=$a\"/VERSION=$b\"/" "/$a.tar" "/$b.tar"
 
