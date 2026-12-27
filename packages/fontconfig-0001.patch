@@ -1,7 +1,7 @@
 diff -ruN a/src/fcdir.c b/src/fcdir.c
---- a/src/fcdir.c	2026-05-21 14:29:58.000000000 +0100
-+++ b/src/fcdir.c	2026-05-22 19:59:48.604842603 +0100
-@@ -80,11 +80,6 @@
+--- a/src/fcdir.c	2026-12-27 09:20:36.000000000 +0000
++++ b/src/fcdir.c	2026-12-27 12:03:24.395986474 +0000
+@@ -72,17 +72,9 @@
      int            old_nfont = set->nfont;
      const FcChar8 *sysroot = FcConfigGetSysRoot (config);
  
@@ -10,11 +10,7 @@ diff -ruN a/src/fcdir.c b/src/fcdir.c
 -	fflush (stdout);
 -    }
 -
-     unsigned int (*query_function) (const FcChar8 *, unsigned int, FcBlanks *, int *, FcFontSet *) =
- #if ENABLE_FONTATIONS && !defined(ENABLE_FREETYPE)
-     FcFontationsQueryAll;
-@@ -100,9 +95,6 @@
-     if (!query_function (file, -1, NULL, NULL, set))
+     if (!FcIndexerQueryAll (file, -1, NULL, set))
  	return FcFalse;
  
 -    if (FcDebug() & FC_DBG_SCAN)
@@ -23,7 +19,7 @@ diff -ruN a/src/fcdir.c b/src/fcdir.c
      for (i = old_nfont; i < set->nfont; i++) {
  	FcPattern *font = set->fonts[i];
  
-@@ -243,7 +235,7 @@
+@@ -227,7 +219,7 @@
      base = file_prefix + strlen ((char *)file_prefix);
  
      if (FcDebug() & FC_DBG_SCAN)
@@ -32,7 +28,7 @@ diff -ruN a/src/fcdir.c b/src/fcdir.c
  
      d = opendir ((char *)s_dir);
      if (!d) {
-@@ -282,8 +274,29 @@
+@@ -266,8 +258,29 @@
      /*
       * Scan file files to build font patterns
       */
@@ -64,8 +60,8 @@ diff -ruN a/src/fcdir.c b/src/fcdir.c
  bail2:
      FcStrSetDestroy (files);
 diff -ruN a/src/fcinit.c b/src/fcinit.c
---- a/src/fcinit.c	2026-05-21 14:29:58.000000000 +0100
-+++ b/src/fcinit.c	2026-05-22 19:59:48.604842603 +0100
+--- a/src/fcinit.c	2026-12-27 09:20:36.000000000 +0000
++++ b/src/fcinit.c	2026-12-27 12:03:24.400834985 +0000
 @@ -36,6 +36,11 @@
  #  pragma message("To suppress these warnings, define FC_NO_MT.")
  #endif
@@ -78,7 +74,7 @@ diff -ruN a/src/fcinit.c b/src/fcinit.c
  static FcConfig *
  FcInitFallbackConfig (const FcChar8 *sysroot)
  {
-@@ -56,12 +61,40 @@
+@@ -56,9 +61,37 @@
      config = FcConfigCreate();
      if (!config)
  	goto bail0;
@@ -116,6 +112,3 @@ diff -ruN a/src/fcinit.c b/src/fcinit.c
  
      return config;
  
- bail1:
-     FcConfigDestroy (config);
- bail0:
