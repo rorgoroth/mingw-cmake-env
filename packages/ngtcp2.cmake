@@ -1,8 +1,8 @@
 ExternalProject_Add(
   ngtcp2
   DEPENDS openssl
-  URL https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.xz
-  URL_HASH SHA256=47a45831928b84f6829834326820b25ecc5728a4971dd1b0cbd7dd4aed99c4d7
+  URL https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.1/ngtcp2-1.27.1.tar.xz
+  URL_HASH SHA256=efca0b48921a3228f09d902680779654e3b0f96d8bd171f3d38107936d6067b4
   DOWNLOAD_EXTRACT_TIMESTAMP 1
   UPDATE_COMMAND ""
   CONFIGURE_COMMAND
